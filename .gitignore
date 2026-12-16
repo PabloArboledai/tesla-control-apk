@@ -1,0 +1,6 @@
+*.p12
+*.keystore
+.secrets-local/
+app/build/
+.gradle/
+local.properties
